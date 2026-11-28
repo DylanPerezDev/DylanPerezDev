@@ -10,7 +10,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Dylan%20C%C3%A1rdenas%20P%C3%A9rez&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Backend%20PHP%2FSymfony%20%C2%B7%20APIs%20e%20integraciones&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Dylan Cárdenas Pérez — Backend PHP/Symfony · APIs e integraciones" />
 
-Practicante de desarrollo en una empresa de **software médico en la nube** · Ingeniería de Sistemas y Computación en la **[UTP](https://www.utp.edu.co)** · Pereira, Colombia 🇨🇴
+Practicante de desarrollo en una empresa de **software médico en la nube** · Ingeniería de Sistemas y Computación en la **[UTP](https://www.utp.edu.co)** · Pereira, Colombia
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dylanperezdev)
 [![Email](https://img.shields.io/badge/ingdylanperez%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ingdylanperez@gmail.com)
