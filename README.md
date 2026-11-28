@@ -24,7 +24,7 @@ Practicante de desarrollo en una empresa de **software médico en la nube** · I
 
 ### 👋 Sobre mí
 
-> Desarrollo backend en **PHP y Symfony** y conecto sistemas por **API**. Hace casi dos años trabajo en una empresa colombiana de software médico, manteniendo la plataforma y construyendo módulos nuevos. Ahora estoy integrando la plataforma directamente con la **API de WhatsApp Business** para dejar de pagar un intermediario por cada mensaje.
+> Desarrollo backend en **PHP y Symfony** y conecto sistemas por **API**. Hace casi dos años trabajo en una empresa colombiana de software médico, manteniendo la plataforma y construyendo módulos nuevos. Ahora estoy integrando la plataforma directamente con la **API de WhatsApp Business**.
 
 - 🔌 Construyendo: integración con WhatsApp Business en PHP/Symfony *(código privado de la empresa)*
 - ☁️ Aprendiendo: Azure
